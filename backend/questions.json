@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "question": "What does HTML stand for?",
+    "options": [
+      "HyperText Markup Language",
+      "HighText Machine Language",
+      "Hyperlinks and Text Markup Language",
+      "Home Tool Markup Language"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": 2,
+    "question": "Which language is primarily used for styling web pages?",
+    "options": [
+      "HTML",
+      "Python",
+      "CSS",
+      "Java"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 3,
+    "question": "Which one is a JavaScript runtime built on Chrome's V8 engine?",
+    "options": [
+      "Deno",
+      "Node.js",
+      "React",
+      "Angular"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 4,
+    "question": "Which data structure uses FIFO (First In First Out)?",
+    "options": [
+      "Stack",
+      "Queue",
+      "Tree",
+      "Graph"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 5,
+    "question": "What is the time complexity of binary search on a sorted array of n elements?",
+    "options": [
+      "O(n)",
+      "O(log n)",
+      "O(n log n)",
+      "O(1)"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 6,
+    "question": "Which SQL clause is used to filter rows returned by a query?",
+    "options": [
+      "GROUP BY",
+      "ORDER BY",
+      "WHERE",
+      "HAVING"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 7,
+    "question": "Which of the following is NOT a programming paradigm?",
+    "options": [
+      "Object-oriented",
+      "Functional",
+      "Procedural",
+      "Relational"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": 8,
+    "question": "What does CSS stand for?",
+    "options": [
+      "Computer Style Sheets",
+      "Cascading Style Sheets",
+      "Creative Style System",
+      "Colorful Style Sheets"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 9,
+    "question": "Which HTTP method is typically used to update a resource?",
+    "options": [
+      "GET",
+      "POST",
+      "PUT",
+      "CONNECT"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 10,
+    "question": "Which of these is a version control system?",
+    "options": [
+      "Docker",
+      "Kubernetes",
+      "Git",
+      "Jenkins"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 11,
+    "question": "In React, which hook is used to manage state in a functional component?",
+    "options": [
+      "useEffect",
+      "useState",
+      "useRef",
+      "useContext"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 12,
+    "question": "Which sorting algorithm is generally fastest on average for large datasets (comparison sorts)?",
+    "options": [
+      "Bubble Sort",
+      "Selection Sort",
+      "Quick Sort",
+      "Insertion Sort"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 13,
+    "question": "What does 'API' stand for?",
+    "options": [
+      "Application Programming Interface",
+      "Applied Program Integration",
+      "Advanced Programming Interface",
+      "Application Protocol Interface"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": 14,
+    "question": "Which of these is a NoSQL database?",
+    "options": [
+      "MySQL",
+      "PostgreSQL",
+      "MongoDB",
+      "SQLite"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 15,
+    "question": "Which HTML tag is used to include JavaScript code?",
+    "options": [
+      "<script>",
+      "<javascript>",
+      "<code>",
+      "<js>"
+    ],
+    "answerIndex": 0
+  }
+]
